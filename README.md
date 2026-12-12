@@ -33,7 +33,7 @@ I enjoy building things that are genuinely useful — from a small tool that mak
 
 | Project | Status |
 | :--- | :--- |
-| **ClipForge** | 🛠️ In development · Private repository |
+| **[ClipForge](https://github.com/sqw1sh/clipforge-releases)** | 🛠️ In development · v0.1.0 (Beta 0.2) |
 | **More projects** | ⏳ Coming soon |
 
 ClipForge is my main project right now. It's still a work in progress, so there's nothing public to share just yet.
